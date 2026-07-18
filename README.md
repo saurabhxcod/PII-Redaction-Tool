@@ -42,6 +42,7 @@ it has the correct format.
 matching – a line/sentence that contains a address-related keyword (Road,
 Society, Floor, Village..) *as well as* a six digit PIN code in India or
 five digit ZIP code in USA is classified as an address.
+
 **2. Unstructured PII → spaCy NER (`en_core_web_sm`).**
 Names and firm names lack any particular formatting — there’s no way to regex
 your way to a pattern like “this capitalized phrase is someone’s name.”
