@@ -60,8 +60,7 @@ ALL CAPS).
 
 **4. Overlap Resolution** If there is any overlap between structured regexes and NER matches, then the structured regex always wins. In case of NER overlaps, the addresses are resolved first before names/organizations as address spans will contain multiple tokens, which can then be split up by the presence of a name in it.
 
-## Precision decisions (explicit, as per the assignment's "Order/Ticket
-number" example):
+## Precision decisions (explicit, as per the assignment's "Order/Ticketnumber" example):
 
 The following have been excluded from being considered as PII and hence not redacted, in line with the assignment's own example that order/ticket numbers should **NOT** be treated as PII:
 - Order Numbers, Ticket IDs, ISINs, CINs (Corporate Identity Numbers) –
